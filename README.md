@@ -1,1 +1,1 @@
-# swiggy-sales-dashboard
+swiggy dashboard
